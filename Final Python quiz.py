@@ -1,9 +1,14 @@
 #store the questions in a variable named questions
-questions = ["What should you do before trusting AI information?"]
+questions = ["What should you do before trusting AI information?", "What should you avoid sharing with an AI chatbot?",
+    "What does it mean when AI hallucinates?"]
 #store the multiple choices for the questions
-choices = ["A. trust AI", "B. verify wih reliable sources", "C. share without checking"]
+choices = ["A. trust AI", "B. verify wih reliable sources", "C. share without checking"], ["A. A general homework question",
+     "B. A public article title",
+     "C. Passwords or private personal information"], ["A. AI produces incorrect or made-up information",
+     "B. AI always verifies facts",
+     "C. AI asks a person for help"]
 #store the correct answer
-correct_answers = ["B"]
+correct_answers = ["B", "C", "A"]
 #store the feedback to show when the user answers incorrectly
 feed_back = ["AI can make mistakes, so information should be verified using reliable sources."]
 
@@ -44,6 +49,7 @@ def run_quiz(questions):
 def show_final_score(score, total):
     print(f"your final score is{score}/{total}")
 
+#call the third function
 score = run_quiz(questions)
 show_final_score(score, len(questions))
 
