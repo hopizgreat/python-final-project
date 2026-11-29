@@ -41,6 +41,10 @@ def run_quiz(questions):
     return score
 
 
-def
+def show_final_score(score, total):
+    print(f"your final score is{score}/{total}")
+
+score = run_quiz(questions)
+show_final_score(score, len(questions))
 
 
