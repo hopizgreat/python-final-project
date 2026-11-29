@@ -51,6 +51,7 @@ def show_final_score(score, total):
 
 #call the third function
 score = run_quiz(questions)
+#this calls the last function, the len is used to count the total number of questions and assing it to the parameter total
 show_final_score(score, len(questions))
 
 
