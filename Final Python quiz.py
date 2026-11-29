@@ -19,7 +19,7 @@ def ask_question(questions, choices):
     for choice in choices:
         print(choice)
     #asks the user to choose an answer
-    user_answer = input("Enter A, B, or C: ")
+    user_answer = input("Enter A, B, or C: ").upper()
     return user_answer
 
 #the second function checks whether the users answer is correct or not
