@@ -14,13 +14,15 @@ feed_back = ["AI can make mistakes, so information should be verified using reli
 
 #1st function asks the user the questions and asks for an input
 def ask_question(questions, choices):
-    print(questions)
+    index = 0
+    print(questions[index])
     #the code below is used to go over and print every choices of the questions
     for choice in choices:
         print(choice)
     #asks the user to choose an answer
     user_answer = input("Enter A, B, or C: ").upper()
     return user_answer
+    index = index + 1
 
 #the second function checks whether the users answer is correct or not
 def check_answer(user_answer, correct_answer):
@@ -32,9 +34,10 @@ def check_answer(user_answer, correct_answer):
 #In the thrid function we call the first and second functions and track the correct answers
 def run_quiz(questions):
     score = 0
+    index = 0
     for question in questions:
-        user_answer = ask_question(questions, choices)
-        is_correct = check_answer(user_answer, correct_answers[0])
+        user_answer = ask_question(questions, choices[index])
+        is_correct = check_answer(user_answer, correct_answers[index])
 
 #now we check if the answer is correct and if it is we track the correct answer
         if is_correct:
@@ -44,6 +47,7 @@ def run_quiz(questions):
             print("inccorect")
             print(feed_back[0])
     return score
+    index += 1
 
 
 def show_final_score(score, total):
